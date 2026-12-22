@@ -1,0 +1,168 @@
+a
+{
+    text-decoration: none;
+    color: inherit;
+}
+table
+{
+    width:85%;
+    margin: 20px auto 50px;
+    border-spacing: 0px 30px;
+    background-color: rgb(241, 241, 241);
+    border-radius: 5px;
+}
+
+tbody td{
+    text-align: center;
+    font-weight: 700;
+    font-size:small;
+}
+
+
+#add{
+    background-color: rgb(23, 23, 95);
+    border: 1px solid transparent;
+    border-radius: 5px;
+    padding: 5px 4px;
+    color: white;
+    font-weight: 800;
+    font-size: small;
+}
+
+
+#delete{
+    background-color: rgb(253, 59, 59);
+    color: white;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    padding: 5px 7px;
+    font-weight: 300;
+}
+button>a{
+    font-weight: bolder;
+}
+
+#edit{
+    background-color: rgb(89, 89, 250);
+    color: white;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    padding: 5px 7px;
+    font-weight: 300;
+
+}
+
+
+#prdImg{
+    width: 42%;
+    height:80px;
+    border-radius: 4px;
+}
+.logo{
+    width: 80px;
+    font-size: 18px;
+    font-weight: 900;
+    text-align: center;
+}
+#imageProduit{
+    width: 300px;
+}
+
+
+
+
+
+
+
+
+/* STYLE ADD */
+form{
+    width: 80%;
+    padding: 30px 0px 20px 15px;
+}
+form p{
+    font-size: small;
+    margin: 30px 0px;
+    font-weight: 800;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    position: relative;
+}
+
+input[name='nomProd']:focus{
+    border: 0px ;
+    outline: 0px;
+    font-weight: 600 ;
+    color: rgb(8, 8, 44);
+    box-shadow: 1px 1px 5px rgb(59, 59, 59);
+}
+input[type='file']{
+    width: 50%;
+    border: 1px solid black !important ;
+    border-radius: 5px;
+    padding: 15px 61px;
+    margin: 10px 10px 10px 25px;
+    font-size: smaller;
+    color: rgb(39, 39, 73);
+    display:block;
+}
+
+input[type='submit']{
+    width: 20%;
+    display:inline-block;
+    color: white;
+    font-size: 16px;
+    background-color: rgb(36, 36, 255);
+    padding: 10px 0px;
+    margin: 0px 20% 12px 3%;
+    border:1px solid transparent ;
+    border-radius: 4px;
+    font-weight: 700;
+
+}
+input[type='submit']:hover{
+    box-shadow: 2px 2px 10px rgb(173, 173, 245);
+    
+}
+input[type='file']::file-selector-button{
+    background-color: white;
+    border: 1px solid rgb(11, 11, 39);
+    color: rgb(11, 11, 39);
+    font-weight: 800;
+    font-size: small;
+    border-radius: 5px;
+    display: block;
+    margin: auto;
+    padding: 8px 5px;
+}
+
+#annuler{
+    width: 20%;
+    display:inline-block;
+    color: rgb(30, 30, 59);
+    font-size: 16px;
+    background-color: transparent;
+    padding: 7px 0px;
+    margin: 0px 3% 12px 20%;
+    border:1px solid rgb(30, 30, 59) ;
+    border-radius: 4px;
+    font-weight: 700;
+
+}
+#annuler:hover{
+    box-shadow: 2px 2px 10px gray;
+}
+input[type='text'], input[type='date']{
+    width: 80%;
+    padding: 7px 3px 7px 6px;
+    position: absolute;
+    right: 0px;
+}
+
+#oldImg{
+    display: block;
+    margin: 10px 0px 10px 20px;
+    width: 100px;
+    height: 100px;
+    border: 1px solid rgb(6, 6, 41);
+    border-radius:5px;
+}
